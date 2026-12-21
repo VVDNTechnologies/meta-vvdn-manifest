@@ -14,12 +14,13 @@
 |-----------------------|------------------|
 | `vvdn-imx-whinlatter` | 5.3 (whinlatter) |
 
-Releases are tagged as `<soc>-som-vX.Y.Z` (for example `imx95-som-v1.0.0`).
+`default.xml` includes the current release manifest,
+`releases/<soc>-som-vX.Y.Z.xml` (for example `releases/imx95-som-v1.0.0.xml`).
 
 ## Getting the source
 
 ```bash
 repo init -u https://github.com/VVDNTechnologies/meta-vvdn-manifest.git \
-          -b refs/tags/imx95-som-vX.Y.Z -m releases/imx95-som-vX.Y.Z.xml
+          -b vvdn-imx-whinlatter -m default.xml
 repo sync -j$(nproc)
 ```
