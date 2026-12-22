@@ -160,7 +160,8 @@
     <project name="meta-vvdn-imx"
              remote="vvdn"
              path="sources/meta-vvdn-imx"
-             revision="whinlatter">
+             revision="refs/tags/imx95-som-v1.0.0"
+             upstream="whinlatter">
 
         <linkfile src="tools/vvdn-imx-setup.sh"
                   dest="vvdn-imx-setup.sh"/>
