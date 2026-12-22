@@ -24,3 +24,14 @@ repo init -u https://github.com/VVDNTechnologies/meta-vvdn-manifest.git \
           -b vvdn-imx-whinlatter -m default.xml
 repo sync -j$(nproc)
 ```
+
+To get a tagged release instead, for example v1.0.0:
+
+```bash
+repo init -u https://github.com/VVDNTechnologies/meta-vvdn-manifest.git \
+          -b refs/tags/imx95-som-v1.0.0 -m default.xml
+repo sync -j$(nproc)
+```
+
+Release tags are named `<soc>-som-vX.Y.Z` and pin every layer, so a
+release always builds the same sources.
