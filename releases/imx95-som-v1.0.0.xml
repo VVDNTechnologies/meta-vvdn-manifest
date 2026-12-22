@@ -52,7 +52,7 @@
     <project name="openembedded-core"
              remote="oe"
              path="sources/openembedded-core"
-             revision="9964fa3da2fa1e7243fba1a826e59f7bb1813706"
+             revision="8751ec83421192fc0f8495fb95798f9eb7be77a0"
              upstream="whinlatter"/>
 
     <project name="meta-yocto"
